@@ -1,0 +1,2 @@
+{
+  "Dependencies": null,"Name":"BookSearch","DisplayName":"藏经阁一键录入","GameVersion":1.20,"Version":2.9,"Desc":"[简介]\r\n1.添加了一键录入按钮，可以将当前地图上的所有秘籍快速录入到藏经阁中，同时删除秘籍，并给小人增加相应的参悟。\n2.研习页面新增\"学习当前页\"按钮, 一键学习当前筛选的所有秘籍.","Author":"LinZhy","UIPackage":null,"ID":"2199817102947332457","Flag":-19409391,"Tags":["Gong","Esoterica","Function","Usability","ExcludeRealmsHeaven"],"IncreasedDesc":"排除了天道遗忘之地的秘籍","IsInsideCreat":false,"Previews":[],"ParentModInfo":null}
